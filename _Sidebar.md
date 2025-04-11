@@ -5,4 +5,5 @@
 - [Installation](Installation)
 - [How 2 Use](How-2-Use)
 - Advanced
+  - [Adding Custom Capes](Custom-Capes)
   - [Adding Custom Skins](Custom-Skins)
