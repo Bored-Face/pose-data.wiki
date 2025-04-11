@@ -19,4 +19,4 @@ To add a custom cape to the P.O.S.E. smartphone data pack, follow these steps:
 3. **Done!**
    That's it! Your custom cape is now integrated into the data pack and ready to use.
 
-   Make sure to give yourself a new smartphone.
+   Your own Smartphone (in your inventory) automagically got updated. Keep in mind other players or other existing smartphones do have to be replaced manually again to include your new cape.
