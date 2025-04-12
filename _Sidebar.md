@@ -5,5 +5,6 @@
 - [Installation](Installation)
 - [How 2 Use](How-2-Use)
 - Advanced
+  - [Adding Custom Poses](Custom-Poses)
   - [Adding Custom Capes](Custom-Capes)
   - [Adding Custom Skins](Custom-Skins)
