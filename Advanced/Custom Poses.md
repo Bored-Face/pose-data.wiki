@@ -58,7 +58,7 @@ To add a custom player statue to the P.O.S.E. smartphone data pack, follow these
    You'll need the pose's ID from step 1. (which goes into `id`) and the display name that will be shown in the smartphone (which goes into `name`). For example:
 
    ```mcfunction
-   function bored-face.pose/add/player {id: "my_pose", name: "My own pose"}
+   function bored-face.pose:add/player {id: "my_pose", name: "My own pose"}
    ```
 
 6. **Done!**

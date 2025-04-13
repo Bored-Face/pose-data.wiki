@@ -13,7 +13,7 @@ To add a custom player skin to the P.O.S.E. smartphone data pack, follow these s
    You'll need the player's name **in all lowercase** as the identifier (we call that `id`) and the display name that will be shown in the smartphone (we call that `name`). For example:
 
    ```mcfunction
-   function bored-face.pose/add/skin {id: "lardtom", name: "LardTom"}
+   function bored-face.pose:add/skin {id: "lardtom", name: "LardTom"}
    ```
 
 3. **Done!**

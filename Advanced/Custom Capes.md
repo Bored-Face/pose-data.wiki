@@ -13,7 +13,7 @@ To add a custom cape to the P.O.S.E. smartphone data pack, follow these steps:
    You'll need the cape's name **in all lowercase** as the identifier (we call that `id`) and the display name that will be shown in the smartphone (we call that `name`). For example:
 
    ```mcfunction
-   function bored-face.pose/add/cape {id: "my_cape", name: "My own cape"}
+   function bored-face.pose:add/cape {id: "my_cape", name: "My own cape"}
    ```
 
 3. **Done!**
