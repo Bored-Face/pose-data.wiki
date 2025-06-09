@@ -2,7 +2,7 @@
 
 P.O.S.E. offers you an easy to use graphical user interface, known as "Smartphone".
 
-To get your own Smartphone simply run the command `/trigger bored-face.pose:smartphone` in the chat. This gives you the Smartphone item, which you can open by interacting with it (by default *Rightclick (RMB)*)
+To get your own Smartphone simply run the command `/trigger bored-face.pose.smartphone` in the chat. This gives you the Smartphone item, which you can open by interacting with it (by default *Rightclick (RMB)*)
 
 ![Image of smartphone](images/smartphone_title.png)
 
